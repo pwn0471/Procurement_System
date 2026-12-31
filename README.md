@@ -44,7 +44,7 @@
 
 ## Overview
 
-Enterprise Procurement System (EPS) is a centralized and modular procurement platform designed to digitize and automate the end-to-end purchasing lifecycle of an organization.
+Enterprises Procurement System (EPS) is a centralized and modular procurement platform designed to digitize and automate the end-to-end purchasing lifecycle of an organization.
 
 The platform enables employees to create purchase requests, routes them through configurable approval workflows, validates budgets, manages vendors and quotations, generates purchase orders, records goods receipt, updates inventory, processes invoices through three-way matching, and completes vendor payments.
 
@@ -54,7 +54,7 @@ EPS is designed with enterprise architecture principles to provide scalability, 
 
 ## Objectives
 
-The primary goals of EPS are:
+The primary goals of EPS are :
 
 - Digitize the complete procurement lifecycle.
 - Reduce manual paperwork and process delays.
@@ -69,7 +69,7 @@ The primary goals of EPS are:
 
 ***
 
-## Key Features
+## Key Features are 
 
 ### Procurement Management
 
@@ -631,7 +631,7 @@ After setup, the application should be accessible at:
 
 - Frontend: `http://localhost:5173`
 - Backend API: `http://localhost:8080`
-- Swagger UI: `http://localhost:8080/swagger-ui/index.html`
+
 
 ### Suggested Startup Order
 
@@ -836,13 +836,9 @@ Each contributor should work in an isolated `feature/*` branch and create Pull R
 
 ## License
 
-This project is developed for academic, learning, and demonstration purposes.
+This project is developed during my internship period.
 
-You may replace this section later with your preferred license, such as:
 
-- MIT License
-- Apache 2.0 License
-- Proprietary Academic Project License
 
 ***
 
